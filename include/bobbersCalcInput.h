@@ -20,8 +20,8 @@ void operand_input(Queue *queue);
  * 1: -
  * 2: *
  * 3: /
- * 4: (
- * 5: )
+ * 4: =
+ * 5: =
  */
-void operator_input(Queue *queue);
+char operator_input(Queue *queue);
 

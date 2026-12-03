@@ -44,3 +44,7 @@ void printQueue(const Queue *queue) {
     }
     printf("\nPRINTING QUEUE END\n");
 }
+
+bool isQueueEmpty(const Queue *queue) {
+    return queue->head == -1;
+}

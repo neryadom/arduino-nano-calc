@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "../include/bobbersCalcInput.h"
+#include <Arduino.h>
 
 #include "../include/bobbersQueue.h"
 
@@ -20,12 +21,10 @@ int button_1_input() {
 void add_num_to_queue(int num, Queue *queue) {
     char temp[10];
     int i = 0;
-
     while (num > 0) {
         temp[i++] = '0' + (num % 10);
         num /= 10;
     }
-
     while (i > 0) {
         pushQueueTail(queue, temp[i--]);
     }
@@ -33,12 +32,12 @@ void add_num_to_queue(int num, Queue *queue) {
 
 void operand_input(Queue *queue) {
     char num = (char)(48 + (button_1_input() % 10));
-
     pushQueueTail(queue, num);
 }
 
-void operator_input(Queue *queue) {
-    char operatorss[] = {'+', '-', '*', '/', '(', ')'};
-    char operatorr = operatorss[button_1_input() % 6];
-    pushQueueTail(queue, operatorr);
+char operator_input(Queue *queue) {
+    char operators[] = {'+', '-', '*', '/', '=', '='};
+    char oper = operators[button_1_input() % 6];
+    pushQueueTail(queue, oper);
+    return oper;
 }

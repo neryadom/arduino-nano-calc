@@ -29,7 +29,8 @@ void popQueueHead(Queue *queue, char *retBuffer);
 /* Prints space separated elements of the queue on a single line*/
 void printQueue(const Queue *queue);
 
+bool isQueueEmpty(const Queue *queue);
 
 /*
  *
- * QUEUE DECLARATION & METHODS DECLARATION START */
+ * QUEUE DECLARATION & METHODS DECLARATION END */
