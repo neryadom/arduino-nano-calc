@@ -1,8 +1,7 @@
-#include "../include/bobbersQueue.h"
-#include <Arduino.h>
-
+#include "bobbersQueue.h"
 #include "bobbersCalc.h"
 #include "bobbersCalcInput.h"
+#include <Arduino.h>
 
 /* MAIN FUNCTIONS START */
 Queue queue;
@@ -14,7 +13,7 @@ void setup() {
 
 void loop() {
 	// Accumulate input
-	char currOperator = NULL;
+	char currOperator = 'a'; // initialize with anything but equal sign
 	while (currOperator != '=') {
 		operand_input(&queue);
 		currOperator = operator_input(&queue);

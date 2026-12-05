@@ -1,8 +1,7 @@
 #include <stdio.h>
-#include "../include/bobbersCalcInput.h"
+#include "bobbersCalcInput.h"
 #include <Arduino.h>
-
-#include "../include/bobbersQueue.h"
+#include "bobbersQueue.h"
 
 int button_1_input() {
     int button_1_Pin = 1;
