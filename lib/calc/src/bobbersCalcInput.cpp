@@ -35,7 +35,7 @@ void operand_input(Queue *queue) {
 }
 
 char operator_input(Queue *queue) {
-    char operators[] = {'+', '-', '*', '/', '=', '='};
+    char operators[] = {'+', '-', '*', '/', '(', ')'};
     char oper = operators[button_1_input() % 6];
     pushQueueTail(queue, oper);
     return oper;

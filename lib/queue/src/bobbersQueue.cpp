@@ -24,8 +24,7 @@ void pushQueueTail(Queue *queue, const char value){
 
 void popQueueHead(Queue *queue, char *retBuffer) {
     if (queue->head == -1) {
-        printf("QUEUE EMPTY");
-        return;
+        *retBuffer = '.';
     }
     *retBuffer = queue->data[queue->head];
     queue->data[queue->head] = '.';
