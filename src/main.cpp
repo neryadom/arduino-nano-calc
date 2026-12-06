@@ -1,4 +1,4 @@
-#include "../include/bobbersQueue.h"
+#include "bobbersQueue.h"
 #include "bobbersCalcDisplay.h"
 
 #include "bobbersQueue.h"
@@ -20,10 +20,13 @@ void setup() {
 }
 
 void loop() {
+	// display
 	lcd.setCursor(0, 0);
 	lcd.print("HELLO");
 	lcd.setCursor(0, 1);
 	lcd.print("BOBBERS");
+	// display
+	//
 	// Accumulate input
 	char currOperator = 'a'; // initialize with anything but equal sign
 	while (currOperator != '=') {
