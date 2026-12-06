@@ -23,7 +23,7 @@ void resetQueue(Queue *queue);
 /* Adds value to the tail of the queue. If Queue is full, then it is wiped with resetQueue */
 void pushQueueTail(Queue *queue, char value);
 
-/* Places tail value of the queue into a buffer, then removes the tail from the Queue. */
+/* Places head value of the queue into a buffer, then removes the head from the Queue. */
 void popQueueHead(Queue *queue, char *retBuffer);
 
 /* Prints space separated elements of the queue on a single line*/
