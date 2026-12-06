@@ -8,7 +8,7 @@ typedef struct stack_t {
 } Stack;
 
 // Memset the stack data with periods symobls. If successful, returns 0, else returns 1.
-int initalizeStack();
+int initializeStack(Stack *stack);
 
 // Get the top of the stack. Returns a period sign if stack is empty
 void popStack(Stack *stack, char* retBuffer);
