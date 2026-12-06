@@ -22,6 +22,7 @@ void operand_input(Queue *queue);
  * 3: /
  * 4: (
  * 5: )
+ * 6: =
  */
 char operator_input(Queue *queue);
 
