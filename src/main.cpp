@@ -19,8 +19,7 @@ void loop() {
 		currOperator = operator_input(&queue);
 	}
 	// Equal sign has been pressed, calculate result
-	int result = 0;
-	int calcRet = calculate(&queue, &result);
+	int calcRet = calculate(&queue);
 	// Display good results
 	if (calcRet == 0) {
 		printf("Success! Result is %d\n", result);

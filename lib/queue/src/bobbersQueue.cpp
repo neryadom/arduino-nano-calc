@@ -36,6 +36,11 @@ void popQueueHead(Queue *queue, char *retBuffer) {
     }
 }
 
+char peekQueueHead(Queue *queue) {
+    if (queue->head == -1) return NULL;
+    return queue->data[queue->head];
+}
+
 void printQueue(const Queue *queue) {
     printf("\nPRINTING QUEUE START\n");
     for (int i = 0; i < queueSize; i++) {
